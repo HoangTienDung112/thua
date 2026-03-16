@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Phiếu thăm dò</title>
+</head>
+
+<body>
+
+<h2 align="center">PHIẾU THĂM DÒ VÀ GÓP Ý</h2>
+
+<form>
+
+<p>
+Họ và tên:
+<input type="text" size="50">
+</p>
+
+<p>
+Giới tính:
+<input type="radio" name="gt" checked> Nam
+<input type="radio" name="gt"> Nữ
+</p>
+
+<p>
+Sở thích:<br>
+<input type="checkbox"> Tin tức<br>
+<input type="checkbox"> Giải trí<br>
+<input type="checkbox"> Thể thao<br>
+<input type="checkbox"> Du lịch
+</p>
+
+<p>
+Nội dung góp ý:<br>
+<textarea rows="5" cols="50"></textarea>
+</p>
+
+<p>
+<input type="submit" value="Gửi đi">
+<input type="reset" value="Nhập lại">
+</p>
+
+</form>
+
+</body>
+</html>
